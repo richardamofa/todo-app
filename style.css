@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+* {
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #2c2a2a;
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+}
+
+.app {
+  background: #ffffffe8;
+  padding: 25px;
+  width: 350px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.338);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: all .5s ease;
+}
+
+.app:hover {
+  transform: translateY(-4px) scale(1);    
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.338);
+}
+
+h1 {
+  font-weight: 600;
+  text-align: center;
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+  font-size: 14px;
+  border: none;
+  border-radius: 10px;
+}
+
+input:focus {
+  outline: none;
+}
+
+button {
+  padding: 8px 12px;
+  background: #ff5252;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  background: #fafafa;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.delete {
+  background: #333;
+  padding: 5px 8px;
+  font-size: 12px;
+}
