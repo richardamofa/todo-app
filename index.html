@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <title>To-Do App</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
 
@@ -11,8 +12,13 @@
     <h1>My To-Do List</h1>
 
     <div class="input-area">
-      <input type="text" id="taskInput" placeholder="Enter a task...">
-      <button id="addBtn">Add</button>
+     <div class="input-flex">
+        <input type="text" id="taskInput" placeholder="Enter a task...">
+        <button id="addBtn">Add</button>
+     </div>
+      <div class="feat">
+        <span><i class="fa-solid fa-lightbulb"></i> Tap on the task to strikethrough if completed</span>
+      </div>
     </div>
 
     <ul id="taskList"></ul>

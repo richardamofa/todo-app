@@ -4,7 +4,7 @@ const list = document.getElementById("taskList");
 
 let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
 
-// Render tasks
+
 function render() {
   list.innerHTML = "";
   tasks.forEach((task, index) => {
@@ -29,7 +29,6 @@ function render() {
   localStorage.setItem("tasks", JSON.stringify(tasks));
 }
 
-// Add task
 addBtn.onclick = () => {
   const text = input.value.trim();
   if (text === "") return;
@@ -39,17 +38,14 @@ addBtn.onclick = () => {
   render();
 };
 
-// Toggle task
 function toggleTask(index) {
   tasks[index].done = !tasks[index].done;
   render();
 }
 
-// Delete task
 function deleteTask(index) {
   tasks.splice(index, 1);
   render();
 }
 
-// Initial render
 render();
